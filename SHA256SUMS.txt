@@ -1,0 +1,2 @@
+c705bf74cd74d8fd5181c6617b60758a9d8c07a0a341a1d7b9b167891d6bd247  WeatherCenterNG.v3.0.6.gadget
+79f73cfb18bd0c6d3d677acc91f5319bfd4faec2bf7ed0de11a0a6272976aff8  WeatherCenterNG.v3.0.6-source.zip
