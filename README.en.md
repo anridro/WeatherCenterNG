@@ -1,6 +1,6 @@
-# WeatherCenter NG
+**English** · [Русский](README.ru.md)
 
-[Русский](README.md)
+# WeatherCenter NG
 
 Unofficial modernization of WeatherCenter 2.6.2 for classic Windows desktop gadgets and GadgetPack. Current test build: **3.0.6**. Public downloads are pending clarification of redistribution rights.
 
@@ -15,4 +15,4 @@ Removing and re-adding the gadget resets settings. Restarting sidebar.exe preser
 
 Weather data: [Open-Meteo](https://open-meteo.com/). Keyless access is intended for non-commercial use, subject to service terms.
 
-[Changelog](CHANGELOG.md) · [Roadmap](ROADMAP.md) · [Credits](CREDITS.md) · [Licensing](LICENSING.md)
+[Changelog](CHANGELOG.md) · [Roadmap](ROADMAP.md) · [Credits](CREDITS.md) · [Licensing](LICENSING.md) · [Security](SECURITY.md)

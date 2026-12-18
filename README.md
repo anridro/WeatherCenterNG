@@ -1,21 +1,18 @@
+**English** · [Русский](README.ru.md)
+
 # WeatherCenter NG
 
-[English](README.en.md)
+Unofficial modernization of WeatherCenter 2.6.2 for classic Windows desktop gadgets and GadgetPack. Current test build: **3.0.6**. Public downloads are pending clarification of redistribution rights.
 
-Неофициальная модернизация WeatherCenter 2.6.2 для классических гаджетов Windows и GadgetPack. Текущая тестовая сборка: **3.0.6**. Публичная загрузка пока не открыта: права на распространение оригинальных ресурсов уточняются.
+## Features
+Current weather, 0/3/5/7-day forecast, 129 px width, five color skins, pressure, cached weather and network recovery. Open-Meteo Best Match, ECMWF, NOAA GFS and DWD ICON are models accessed through one service. Default automatic refresh: 30 minutes.
 
-## Возможности
-- Текущая погода и прогноз на 0/3/5/7 дней; ширина 129 px.
-- Open-Meteo: Best Match, ECMWF, NOAA GFS, DWD ICON. Это модели одного сервиса, не независимые поставщики.
-- Пять цветовых оформлений, давление, кэш и повторные попытки при сбоях.
-- Поиск города и автоматическое обновление (по умолчанию 30 минут).
+## Installation (existing test package holders)
+Install GadgetPack from a trusted source, close the previous gadget, open the `.gadget` package and confirm installation. Add the gadget and select a city. Classic gadgets have extensive local permissions; install only trusted packages.
 
-## Установка (для обладателей тестовой сборки)
-Установите GadgetPack из доверенного источника, закройте старый экземпляр, откройте файл `.gadget` и подтвердите установку. Добавьте гаджет и выберите город в настройках. Классические гаджеты имеют расширенные локальные права; устанавливайте только доверенные пакеты.
+## Known limitations
+Removing and re-adding the gadget resets settings. Restarting sidebar.exe preserved settings in user testing; a full Windows reboot has not yet been verified. Compatibility with every Windows version is not claimed.
 
-## Известные ограничения
-При удалении и повторном добавлении экземпляра настройки сбрасываются. Перезапуск sidebar.exe сохраняет настройки (проверено пользователем); полная перезагрузка Windows пока не проверена. Совместимость со всеми версиями Windows не заявлена.
+Weather data: [Open-Meteo](https://open-meteo.com/). Keyless access is intended for non-commercial use, subject to service terms.
 
-[История](CHANGELOG.md) · [План](ROADMAP.md) · [Авторы](CREDITS.md) · [Права](LICENSING.md) · [Безопасность](SECURITY.md)
-
-Метеоданные: [Open-Meteo](https://open-meteo.com/). Использование без ключа предусмотрено для некоммерческого сценария; применяются условия сервиса.
+[Changelog](CHANGELOG.md) · [Roadmap](ROADMAP.md) · [Credits](CREDITS.md) · [Licensing](LICENSING.md) · [Security](SECURITY.md)
